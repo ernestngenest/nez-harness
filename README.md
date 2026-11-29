@@ -12,6 +12,14 @@ Portable coding-agent configuration for three providers: **Claude Code**, **Code
 
 Each directory has its own `README.md` with the exact file-by-file breakdown and secret-handling notes for that provider. Skills are authored once (mostly under `claude-code/skills/`) and mirrored into `codex/agent-skills/` and `opencode/skills/` — all three use a compatible `<skill-name>/SKILL.md` folder format.
 
+## pstack
+
+[pstack](https://github.com/cursor/plugins/tree/main/pstack) (Lauren Tan) lives in `claude-code/skills/pstack/`, `codex/agent-skills/pstack/`, and `opencode/skills/pstack/`, 68 skill folders per profile. It is not counted in the Skills table below. Agents only discover skills one folder deep, so install each skill as `<skills-dir>/<name>/`, not under `pstack/`. Skip `tdd`, `teach`, and `unslop`, which already exist at top level as different skills.
+
+- Base: [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude), with Codex, Copilot, Muse, and Pi tool mappings in `poteto-mode/references/`.
+- Orca: [tauri-epo/pstack-orca](https://github.com/tauri-epo/pstack-orca) (pstack 0.15.46) adds `poteto-mode/references/orca-tools.md`, the mapping from Cursor names to Orca workers, plus the skills `statechart`, `ketchup-video`, and `make-bot-ui`. Skills that carry the platform lines got an `On Orca` line. Model choices go in `~/.pstack-orca/pstack-models.md`.
+- `grilling`, `diagnosing-bugs`, `research`, `wizard`, and `writing-for-agents` from pstack-orca already exist at top level, so they were not added again.
+
 ## Skills
 
 Every skill folder present under `claude-code/skills/`, `codex/agent-skills/`, and `opencode/skills/` — 141 skills total. Descriptions are copied verbatim from each skill's `SKILL.md` frontmatter. `claude-code/skills/learned/` is an empty placeholder folder (no `SKILL.md`) and is not listed.

@@ -8,6 +8,8 @@ paths: ["**/*.ts", "**/*.tsx"]
 
 On Muse, read the [platform mapping](../poteto-mode/references/muse-tools.md), including its per-skill notes, before following this skill.
 
+On Orca, read the [Orca mapping](../poteto-mode/references/orca-tools.md) once per session before following this skill.
+
 Apply the **type-system-discipline** principle skill first.
 
 | Rule | Summary |

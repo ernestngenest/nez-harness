@@ -9,6 +9,8 @@ On GitHub Copilot, read the [platform mapping](../poteto-mode/references/copilot
 
 On Muse, read the [platform mapping](../poteto-mode/references/muse-tools.md), including its per-skill notes, before following this skill.
 
+On Orca, read the [Orca mapping](../poteto-mode/references/orca-tools.md) once per session before following this skill.
+
 Keep one canonical log.
 
 ## The format
