@@ -2,6 +2,12 @@
 
 Adapted from `claude-code/` to OpenCode's native config conventions.
 
+## pstack
+
+For OpenCode 1, run `python opencode/install-pstack.py` from the repository root after restoring the profile. This requires Python 3.10+, Git and network access. The installer backs up the previous native pstack directory and installs 69 prefixed skills.
+
+Restart OpenCode and check `opencode debug skill` for `pstack-poteto-mode`. This installation includes skills only. Workflows that require the native plugin's agents or routing hook need [OpenCode 2](https://github.com/michael-denyer/pstack-claude#opencode).
+
 | File/folder | OpenCode source | What it is |
 |---|---|---|
 | `AGENTS.md` | `~/.config/opencode/AGENTS.md` | Global rules — same content as `claude-code/CLAUDE.md`, paths in the stack-doc table updated to the OpenCode docs location |

@@ -68,3 +68,10 @@ approval_mode = "approve"
 [mcp_servers.gbrain.tools.search]
 approval_mode = "approve"
 # END imported from ai-cli-config/claude-code
+
+[marketplaces.pstack-claude]
+source_type = "git"
+source = "https://github.com/michael-denyer/pstack-claude.git"
+
+[plugins."pstack@pstack-claude"]
+enabled = true

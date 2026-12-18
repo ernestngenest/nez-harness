@@ -14,6 +14,8 @@ Each directory has its own `README.md` with the exact file-by-file breakdown and
 
 ## pstack
 
+For [Codex](codex/README.md#pstack), install the native plugin. For [OpenCode 1](opencode/README.md#pstack), run `python opencode/install-pstack.py` after restoring the profile to install all 69 skills with the `pstack-` prefix.
+
 The [Claude Code profile](claude-code/README.md#pstack) enables [pstack-claude](https://github.com/michael-denyer/pstack-claude) through the plugin marketplace. Restore both plugin settings to get all 69 skills, including the namespaced versions of `tdd`, `teach` and `unslop`. You can skip the nested `skills/pstack/` folder when installing Claude Code.
 
 The separate Orca-compatible [pstack](https://github.com/cursor/plugins/tree/main/pstack) snapshot remains in `claude-code/skills/pstack/`, `codex/agent-skills/pstack/`, and `opencode/skills/pstack/` (68 folders each). For manual Orca installs, copy each skill to `<skills-dir>/<name>/` and skip `tdd`, `teach`, and `unslop` to preserve the existing top-level skills. Both collections are excluded from the Skills table below.

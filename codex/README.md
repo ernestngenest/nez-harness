@@ -2,6 +2,18 @@
 
 This directory contains the portable Codex configuration exported from the local machine.
 
+## pstack
+
+After restoring the profile, install the native plugin and check its status.
+
+```sh
+codex plugin marketplace add michael-denyer/pstack-claude
+codex plugin add pstack@pstack-claude
+codex plugin list -m pstack-claude
+```
+
+Start a fresh session and select `$pstack:poteto-mode`. Skip the Orca snapshot in `agent-skills/pstack/` when copying skills. Back up any old shared `~/.agents/skills/pstack` outside the skills directory to prevent duplicates.
+
 ## Contents
 
 - `AGENTS.md`: global agent rules and the Anti-Slop Gate.
