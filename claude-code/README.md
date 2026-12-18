@@ -18,6 +18,22 @@ Extracted from `~/.claude` and `~/.claude.json` on this Mac (2026-08-15).
 (Context7 API key, browser-act bearer token). Don't push this folder to a public
 git remote as-is.
 
+## pstack
+
+Include both `extraKnownMarketplaces` and `enabledPlugins` from `settings.json` when restoring this profile. The [pstack plugin](https://github.com/michael-denyer/pstack-claude) needs Git and network access on first install. It includes a SessionStart hook that routes tasks to poteto-mode.
+
+To add pstack to an existing Nez installation without replacing other settings, run these commands once. Skip the first command if the marketplace is already registered.
+
+```sh
+claude plugin marketplace add michael-denyer/pstack-claude
+claude plugin install pstack@pstack-claude
+claude plugin details pstack@pstack-claude
+```
+
+If you previously copied the bundled `~/.claude/skills/pstack/` directory, move that directory outside the skills folder after verifying the plugin. Keep any local edits in your backup. Restart Claude Code and try `/pstack:poteto-help`. Use `/pstack:tdd`, `/pstack:teach` and `/pstack:unslop` alongside the existing Nez commands.
+
+The tested upstream revision `e7a3384` provides 69 skills, four agents and one hook. Marketplace installs follow upstream releases.
+
 ## To apply on another PC
 Copy/symlink each file back to its source path under `~/.claude/` (create `docs/`,
 `skills/`, `commands/`, `hooks/` subfolders as needed), and merge `mcp-servers.json`'s
